@@ -1,16 +1,6 @@
 <div align="center">
 
-<img src="assets/vivekk-banner.svg" alt="Stylish vivekk banner: curious mind, chaotic tabs, cool projects" width="100%" />
-
-<br />
-
-<img src="https://skillicons.dev/icons?i=ts,py,java,git,github&amp;theme=dark&amp;perline=5" alt="TypeScript, Python, Java, Git, and GitHub" />
-
-<br />
-
-**TypeScript · Python · Java · Git · GitHub**
-
-*Turning “wait, what if…?” into “yo, it actually works!”* ✨
+<img src="assets/vivekk-banner.svg" alt="vivekk — building things, figuring things out" width="100%" />
 
 </div>
 
